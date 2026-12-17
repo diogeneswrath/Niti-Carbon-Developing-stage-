@@ -1,0 +1,23 @@
+{
+  "note": "Plain-language names and short explanations for each question. The help lines only explain the term; they make no legal claim. Drafted by an assistant: please read each one before publishing.",
+  "facts": {
+    "land_status":   {"label": "Land status", "options": ["Unknown", "Forest land", "Revenue land", "Private land", "Other"],
+                      "help": "How the land is officially recorded. Check the land records (for example the 7/12 extract in Maharashtra) or ask the local revenue office."},
+    "forest_rights": {"label": "Forest rights present?", "options": ["Unknown", "Yes", "No"],
+                      "help": "Whether any individual or community forest-rights claims exist on the land. The Forest Rights Act 2006 is the law that recognises such rights."},
+    "gram_sabha":    {"label": "Gram Sabha process", "options": ["Unknown", "Yes", "No", "Not applicable"],
+                      "help": "The Gram Sabha is the assembly of all adult residents of a village. This asks whether it has been consulted or has passed a resolution on the project."},
+    "crz_location":  {"label": "CRZ location", "options": ["Unknown", "Within CRZ", "Outside CRZ", "CRZ-IA", "CRZ-IB", "CRZ-II", "CRZ-III", "CRZ-IV"],
+                      "help": "The Coastal Regulation Zone is land and water near the coast covered by a national notification. Your state's coastal zone map shows which category a plot falls in."},
+    "crz_clearance": {"label": "CRZ clearance / permission", "options": ["Unknown", "Yes", "No", "Not required (verified)"],
+                      "help": "Whether the project has a permission or clearance under the coastal notification, or has been confirmed as not needing one."},
+    "campa_overlap": {"label": "CAMPA overlap", "options": ["Unknown", "Yes", "No"],
+                      "help": "CAMPA funds forest planting to make up for forest land used for other purposes. This asks whether your plot is already part of such a planting programme."},
+    "campa_permission": {"label": "CAMPA permission / order", "options": ["Unknown", "Yes", "No", "Not applicable"],
+                      "help": "Whether the forest department has given a written order or permission covering the overlap."},
+    "carbon_export": {"label": "Carbon export / international transfer", "options": ["Unknown", "Yes", "No"],
+                      "help": "Whether any credits will be sold or transferred to a buyer outside India."},
+    "article6_authorisation": {"label": "Article 6 authorisation", "options": ["Unknown", "Yes", "No", "Not applicable"],
+                      "help": "Article 6 of the Paris Agreement covers countries cooperating on emission cuts, including transfers of credits. This asks whether the government has authorised your transfer."}
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "version": "0.1-draft",
+  "note": "Three plain questions decide which rule packs run. Answers are facts about the project, not separate sections of the app.",
+  "questions": [
+    {
+      "id": "track",
+      "label": "Which best describes the project?",
+      "help": "Factories that the government has notified under the Carbon Credit Trading Scheme follow a different rulebook from voluntary projects.",
+      "options": [
+        {"value": "compliance", "label": "A factory notified as an 'obligated entity' (must meet an emissions target)"},
+        {"value": "offset_domestic", "label": "A voluntary project selling credits within India"},
+        {"value": "offset_international", "label": "A voluntary project that may sell credits abroad"},
+        {"value": "not_sure", "label": "Not sure"}
+      ]
+    },
+    {
+      "id": "activity",
+      "label": "What does the project do?",
+      "help": "Only mangrove restoration, agroforestry and REDD+ are built so far. Others are listed on the coverage page.",
+      "options": [
+        {"value": "Mangrove restoration", "label": "Mangrove restoration"},
+        {"value": "Agroforestry", "label": "Agroforestry"},
+        {"value": "REDD+", "label": "REDD+"},
+        {"value": "other", "label": "Something else (not built yet)"}
+      ]
+    },
+    {
+      "id": "site_conditions",
+      "label": "What is true about the site? (tick all that apply)",
+      "multi": true,
+      "help": "These are facts about the place, not types of project. A solar farm on the coast would also tick 'Coastal'.",
+      "options": [
+        {"value": "coastal", "label": "Coastal or tidal area"},
+        {"value": "forest_tribal", "label": "Forest land or an area with forest-rights claims"},
+        {"value": "public_funds", "label": "May overlap a public planting programme (for example CAMPA)"},
+        {"value": "not_sure", "label": "Not sure"}
+      ]
+    }
+  ],
+  "which_rules_run": {
+    "rule": "A rule with site_tag T runs when T is ticked, or when 'not_sure' is ticked. A rule tagged 'international_sale' runs only when track is 'offset_international' or 'not_sure'. When track is 'compliance', no site rule runs (the compliance pack handles it).",
+    "tag_to_track_gate": {"international_sale": ["offset_international", "not_sure"]}
+  },
+  "coverage": [
+    {"pack": "coastal_site_laws", "title": "Site laws (forest rights, coast, public funds, international sale)", "state": "built_unverified", "note": "Rules exist; sources still UNVERIFIED."},
+    {"pack": "ccts_compliance", "title": "CCTS compliance for obligated factories", "state": "draft_from_ledger", "note": "To be generated from the 30-clause ledger, which describes the 2023 draft. Re-point to Version 1.0 first."},
+    {"pack": "ccts_offset", "title": "CCTS offset registration and methodologies", "state": "not_built", "note": ""},
+    {"pack": "registry_rules", "title": "International registry rules (Verra, Gold Standard)", "state": "not_built", "note": ""},
+    {"pack": "other_activities", "title": "Renewables, waste, agriculture, industrial efficiency", "state": "not_built", "note": "Add only when the methodology and sources can be verified."}
+  ]
+}

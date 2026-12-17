@@ -1,0 +1,11 @@
+/* Additive Niti-Carbon 0.3.0 patches */
+.main{max-width:1180px!important}
+.page p{max-width:72ch}
+.field label,.nav button{font-family:inherit!important}
+.field select,.field input,.field textarea{font-family:inherit!important}
+.status-chip{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:4px 9px;font-size:11px;font-weight:700;border:1px solid transparent}
+.status-triggered{background:#3a211d;color:#ef917d;border-color:#8b4739}.status-unresolved{background:#342b1d;color:#e8ca70;border-color:#806a32}.status-not_triggered{background:#273329;color:#a8c7a7;border-color:#536d55}.status-not_run{background:#292b27;color:#b8baad;border-color:#55584d}
+.rule-card{border-left:4px solid #85896a;margin:12px 0}.rule-card.triggered{border-left-color:#d74930}.rule-card.unresolved{border-left-color:#d9b842}.rule-card.not_triggered{border-left-color:#6eaa62}.rule-card h3{margin:0}.rule-card p{margin:8px 0}.rule-question{display:inline-flex;gap:8px;align-items:center;margin:5px 10px 5px 0}.rule-question select{max-width:260px;background:#252720;color:inherit;border:1px solid #55584d;border-radius:7px;padding:7px}
+.start-question{margin:13px 0}.start-question label{display:block;font-weight:650;margin-bottom:5px}.start-question .help{color:var(--muted);font-size:12px;margin:4px 0 8px}.start-question select{width:100%;max-width:560px;background:#252720;color:inherit;border:1px solid #55584d;border-radius:7px;padding:9px}.start-question .checkline{display:inline-flex;gap:7px;align-items:center;margin:5px 15px 5px 0;font-weight:400}
+.unverified-ref,.quote-badge{display:inline-block;background:#30312b;color:#bfc0b4;border:1px solid #55584d;border-radius:5px;padding:2px 6px;font-size:10px;font-weight:650;white-space:nowrap}.quote-badge{margin:3px 0 8px}.map-credit{font-size:10px;color:#87947e;margin-top:6px}.map-credit a{color:inherit;text-decoration:underline}.map-shape-extent{fill:none!important;stroke:#85896a!important;stroke-width:2!important;stroke-dasharray:5 4!important}.no-screening{padding:15px;border:1px dashed var(--line);border-radius:9px;color:var(--muted)}
+.fact-hidden{display:none!important}.screening-meter{margin-top:17px;padding-top:13px;border-top:1px solid var(--line)}

@@ -1,0 +1,106 @@
+{
+  "pack_id": "coastal_site_laws",
+  "title": "Site laws: forest rights, coast, public funds, international sale",
+  "version": "0.1-draft",
+  "built_from": "The four screening checks already in Carbon_Niti_Website (2).html, rewritten as data. No new legal rules were added.",
+  "verification_note": "Every source below is UNVERIFIED. Nobody has yet checked these references against the official text.",
+  "rules": [
+    {
+      "id": "FRA-01",
+      "topic": "Forest Rights Act / Gram Sabha",
+      "site_tag": "forest_tribal",
+      "base_risk": "Medium",
+      "applies_if": {
+        "any": [
+          {"fact": "land_status", "op": "==", "value": "Forest land"},
+          {"fact": "forest_rights", "op": "==", "value": "Yes"}
+        ]
+      },
+      "raise_to_high_if": {"all": [{"fact": "gram_sabha", "op": "==", "value": "No"}]},
+      "also_ask": ["gram_sabha"],
+      "texts": {
+        "triggered": "Forest land or forest rights are indicated.",
+        "triggered_high": "Forest land or forest rights are indicated, while the project reports no Gram Sabha process.",
+        "unresolved": "We cannot tell yet whether forest land or forest rights are involved.",
+        "not_triggered": "Not triggered by the facts entered: land status is '{land_status}' and forest rights are '{forest_rights}'. Re-check if either changes."
+      },
+      "need": "Map rights; obtain Gram Sabha records, claims/settlement status, resolutions and any consent evidence.",
+      "source": {
+        "document": "Forest Rights Act 2006 and Rules",
+        "reference": "FRA 2006 sections 3, 5 and 6 (as listed in the current prototype)",
+        "quote": "",
+        "status": "UNVERIFIED"
+      }
+    },
+    {
+      "id": "CRZ-01",
+      "topic": "Coastal Regulation Zone",
+      "site_tag": "coastal",
+      "base_risk": "Medium",
+      "applies_if": {
+        "all": [
+          {"fact": "crz_location", "op": "in", "value": ["Within CRZ", "CRZ-IA", "CRZ-IB", "CRZ-II", "CRZ-III", "CRZ-IV"]}
+        ]
+      },
+      "raise_to_high_if": {"all": [{"fact": "crz_clearance", "op": "==", "value": "No"}]},
+      "also_ask": ["crz_clearance"],
+      "texts": {
+        "triggered": "The project is indicated within a CRZ area; the exact category and permission route still need checking.",
+        "triggered_high": "The project is indicated within a CRZ area and reports no clearance.",
+        "unresolved": "We cannot tell yet whether the project is inside a CRZ area.",
+        "not_triggered": "Not triggered by the facts entered: CRZ location is '{crz_location}'. Re-check if the coordinates or the CRZ map change."
+      },
+      "need": "Obtain the CRZ map or coastal zone management plan, parcel coordinates and the permission record.",
+      "source": {
+        "document": "CRZ Notification 2019 and amendments",
+        "reference": "CRZ Notification 2019 (as listed in the current prototype)",
+        "quote": "",
+        "status": "UNVERIFIED"
+      }
+    },
+    {
+      "id": "CAMPA-01",
+      "topic": "CAMPA / public programme overlap",
+      "site_tag": "public_funds",
+      "base_risk": "Medium",
+      "applies_if": {"all": [{"fact": "campa_overlap", "op": "==", "value": "Yes"}]},
+      "raise_to_high_if": {"all": [{"fact": "campa_permission", "op": "==", "value": "No"}]},
+      "also_ask": ["campa_permission"],
+      "texts": {
+        "triggered": "Overlap with a CAMPA or public programme is reported.",
+        "triggered_high": "Overlap with a CAMPA or public programme is reported without a permission or order.",
+        "unresolved": "We cannot tell yet whether the project area overlaps a CAMPA or public programme.",
+        "not_triggered": "Not triggered by the facts entered: CAMPA overlap is '{campa_overlap}'. Re-check if parcel-level records show otherwise."
+      },
+      "need": "Obtain CAMPA maps, sanctions, work orders and state records for the parcel.",
+      "source": {
+        "document": "CAMPA instruments and state records",
+        "reference": "Applicable CAMPA instruments (as listed in the current prototype)",
+        "quote": "",
+        "status": "UNVERIFIED"
+      }
+    },
+    {
+      "id": "ART6-01",
+      "topic": "Paris Agreement Article 6 (international transfer)",
+      "site_tag": "international_sale",
+      "base_risk": "Medium",
+      "applies_if": {"all": [{"fact": "carbon_export", "op": "==", "value": "Yes"}]},
+      "raise_to_high_if": {"all": [{"fact": "article6_authorisation", "op": "==", "value": "No"}]},
+      "also_ask": ["article6_authorisation"],
+      "texts": {
+        "triggered": "An international transfer is planned; authorisation status needs checking.",
+        "triggered_high": "An international transfer is planned without reported Article 6 authorisation.",
+        "unresolved": "We cannot tell yet whether any credits will be transferred abroad.",
+        "not_triggered": "Not triggered by the facts entered: international transfer is '{carbon_export}'. Re-check if the plan changes."
+      },
+      "need": "Confirm whether a transfer is planned and whether authorisation is required or already obtained.",
+      "source": {
+        "document": "Source to be confirmed",
+        "reference": "Source to be confirmed. Not found in the BEE Detailed Procedure for Compliance Mechanism.",
+        "quote": "",
+        "status": "UNVERIFIED"
+      }
+    }
+  ]
+}
